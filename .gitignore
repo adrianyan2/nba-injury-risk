@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pkl
+*.parquet
+data/
+outputs/
+models/
+.DS_Store
+mlruns/
+.env
+*.ipynb
+.ipynb_checkpoints/
